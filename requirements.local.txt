@@ -1,0 +1,16 @@
+fastapi==0.104.1
+uvicorn==0.35.0
+aiohttp==3.9.4
+python-multipart
+pydantic
+streamlit
+# keep other packages as in original requirements
+
+
+
+myenv312\Scripts\activate
+set PYTHONPATH=%cd%
+streamlit run debug_upload.py
+
+python -m uvicorn docmintservice.main:app --reload --port 8002
+

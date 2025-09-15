@@ -1,0 +1,3 @@
+
+class InvalidError(Exception):
+    pass

@@ -1,0 +1,111 @@
+# Core Web Framework
+fastapi==0.115.13
+starlette==0.46.0
+uvicorn==0.34.3
+
+# Authentication & Security
+passlib==1.7.4
+bcrypt==4.1.3
+pyjwt==2.10.1
+itsdangerous==2.2.0
+cryptography==44.0.1
+
+# Database
+SQLAlchemy==2.0.30
+psycopg2-binary==2.9.10
+pgvector==0.4.1
+greenlet==3.1.1
+
+# File Upload / Handling
+python-multipart==0.0.20
+minio==7.2.15
+puremagic==1.28
+
+# HTTP & Networking
+requests==2.32.4
+requests-toolbelt==1.0.0
+httpx==0.28.1
+httpcore==1.0.7
+urllib3==2.5.0
+idna==3.10
+h11==0.14.0
+sniffio==1.3.1
+httplib2==0.22.0
+yarl==1.18.3
+frozenlist==1.5.0
+multidict==6.1.0
+
+# Data Science & ML (used in langchain / transformers stack)
+numpy==2.2.5
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+threadpoolctl==3.5.0
+joblib==1.4.2
+torch==2.6.0
+transformers==4.49.0
+tokenizers==0.21.0
+huggingface-hub==0.29.1
+safetensors==0.5.3
+tqdm==4.67.1
+regex==2024.11.6
+
+# LangChain & AI Utils
+langchain==0.3.19
+langchain-core==0.3.40
+langchain-text-splitters==0.3.6
+langsmith==0.3.11
+tenacity==9.0.0
+orjson==3.10.18
+
+# Date & Time
+python-dateutil==2.9.0.post0
+pytz==2025.1
+tzdata==2025.1
+isodate==0.6.1
+
+# Parsing & Serialization
+pydantic==2.11.7
+PyYAML==6.0.2
+jsonpatch==1.33
+jsonpointer==3.0.0
+simplejson==3.20.1
+looseversion==1.3.0
+packaging==24.2
+propcache==0.3.0
+
+# Graphs, Provenance, XML, RDF
+networkx==3.4.2
+rdflib==6.3.2
+prov==2.0.1
+lxml==5.3.1
+pydot==3.0.4
+
+# Misc Utilities
+pathlib==1.0.1
+sympy==1.13.1
+mpmath==1.3.0
+traits==7.0.2
+metrics==0.0.2
+pairwise==0.1
+tools==0.1.9
+pytils==0.4.1
+pycparser==2.22
+zstandard==0.23.0
+nibabel==5.3.2
+nipype==1.9.2
+pyxnat==1.6.3
+
+# Templates
+Jinja2==3.1.5
+MarkupSafe==3.0.2
+
+# Build Tools
+setuptools==75.8.2
+wheel==0.45.1
+pip==25.1
+
+# Frontend (extra)
+frontend==0.0.3
+fitz==0.0.1.dev2
+fsspec==2025.2.0
